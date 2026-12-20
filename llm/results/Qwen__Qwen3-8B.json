@@ -1,0 +1,1198 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "load_s": 20.8,
+ "vram_gb": 16.6,
+ "rows": [
+  {
+   "lang": "zh",
+   "q": "帶我去椅子那邊",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "椅子",
+    "candidates": [
+     "chair"
+    ],
+    "reply_arrive": "椅子在這裡，請坐下來吧。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"椅子\", \"candidates\": [\"chair\"], \"reply_arrive\": \"椅子在這裡，請坐下來吧。\"}",
+   "s": 3.22
+  },
+  {
+   "lang": "en",
+   "q": "go to the chair",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "chair"
+    ],
+    "reply_arrive": "椅子在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"chair\"], \"reply_arrive\": \"椅子在這裡。\"}",
+   "s": 2.89
+  },
+  {
+   "lang": "zh",
+   "q": "帶我去沙發",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "沙發",
+    "candidates": [
+     "sofa"
+    ],
+    "reply_arrive": "沙發在這裡，請坐下來。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"沙發\", \"candidates\": [\"sofa\"], \"reply_arrive\": \"沙發在這裡，請坐下來。\"}",
+   "s": 3.38
+  },
+  {
+   "lang": "en",
+   "q": "take me to the sofa",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "sofa",
+    "candidates": [
+     "sofa"
+    ],
+    "reply_arrive": "沙發在這裡，請坐下來。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"sofa\", \"candidates\": [\"sofa\"], \"reply_arrive\": \"沙發在這裡，請坐下來。\"}",
+   "s": 3.38
+  },
+  {
+   "lang": "zh",
+   "q": "去床那邊",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "床",
+    "candidates": [
+     "bed"
+    ],
+    "reply_arrive": "床在這裡了，請小心。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"床\", \"candidates\": [\"bed\"], \"reply_arrive\": \"床在這裡了，請小心。\"}",
+   "s": 3.13
+  },
+  {
+   "lang": "en",
+   "q": "go over to the bed",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "床",
+    "candidates": [
+     "bed"
+    ],
+    "reply_arrive": "我已經到達床邊了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"床\", \"candidates\": [\"bed\"], \"reply_arrive\": \"我已經到達床邊了。\"}",
+   "s": 3.13
+  },
+  {
+   "lang": "zh",
+   "q": "帶我去桌子",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "桌子",
+    "candidates": [
+     "table"
+    ],
+    "reply_arrive": "桌子在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"桌子\", \"candidates\": [\"table\"], \"reply_arrive\": \"桌子在這裡。\"}",
+   "s": 2.81
+  },
+  {
+   "lang": "en",
+   "q": "take me to the table",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "桌子",
+    "candidates": [
+     "table"
+    ],
+    "reply_arrive": "桌子在這裡，請過來吧。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"桌子\", \"candidates\": [\"table\"], \"reply_arrive\": \"桌子在這裡，請過來吧。\"}",
+   "s": 3.14
+  },
+  {
+   "lang": "zh",
+   "q": "我要去櫃子",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "櫃子",
+    "candidates": [
+     "cabinet"
+    ],
+    "reply_arrive": "櫃子在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"櫃子\", \"candidates\": [\"cabinet\"], \"reply_arrive\": \"櫃子在這裡。\"}",
+   "s": 3.05
+  },
+  {
+   "lang": "en",
+   "q": "I want to go to the cabinet",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "櫃子",
+    "candidates": [
+     "cabinet"
+    ],
+    "reply_arrive": "櫃子在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"櫃子\", \"candidates\": [\"cabinet\"], \"reply_arrive\": \"櫃子在這裡。\"}",
+   "s": 3.05
+  },
+  {
+   "lang": "zh",
+   "q": "找一下飲水機在哪",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "飲水機",
+    "candidates": [
+     "water_dispenser"
+    ],
+    "reply_arrive": "飲水機在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"飲水機\", \"candidates\": [\"water_dispenser\"], \"reply_arrive\": \"飲水機在這裡。\"}",
+   "s": 3.29
+  },
+  {
+   "lang": "en",
+   "q": "find the water dispenser",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser"
+    ],
+    "reply_arrive": "水 dispenser 在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\"], \"reply_arrive\": \"水 dispenser 在這裡。\"}",
+   "s": 3.22
+  },
+  {
+   "lang": "zh",
+   "q": "去拿杯子",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "杯子",
+    "candidates": [
+     "cup"
+    ],
+    "reply_arrive": "杯子在這裡，請拿取。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"杯子\", \"candidates\": [\"cup\"], \"reply_arrive\": \"杯子在這裡，請拿取。\"}",
+   "s": 3.14
+  },
+  {
+   "lang": "en",
+   "q": "go get a cup",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可裝水",
+    "candidates": [
+     "cup"
+    ],
+    "reply_arrive": "杯子在這裡，請拿取。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可裝水\", \"candidates\": [\"cup\"], \"reply_arrive\": \"杯子在這裡，請拿取。\"}",
+   "s": 3.3
+  },
+  {
+   "lang": "zh",
+   "q": "去冰箱",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "冰箱",
+    "candidates": [
+     "refrigerator"
+    ],
+    "reply_arrive": "冰箱在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"冰箱\", \"candidates\": [\"refrigerator\"], \"reply_arrive\": \"冰箱在這裡。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "en",
+   "q": "go to the fridge",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "冰箱",
+    "candidates": [
+     "refrigerator"
+    ],
+    "reply_arrive": "冰箱在這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"冰箱\", \"candidates\": [\"refrigerator\"], \"reply_arrive\": \"冰箱在這裡。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "zh",
+   "q": "好累喔我想休息一下",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐或可躺",
+    "candidates": [
+     "sofa",
+     "bed",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請在這邊休息一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐或可躺\", \"candidates\": [\"sofa\", \"bed\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請在這邊休息一下。\"}",
+   "s": 4.69
+  },
+  {
+   "lang": "en",
+   "q": "I'm so tired, I want to rest a bit",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐或可躺",
+    "candidates": [
+     "sofa",
+     "bed",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請在這邊休息一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐或可躺\", \"candidates\": [\"sofa\", \"bed\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請在這邊休息一下。\"}",
+   "s": 4.69
+  },
+  {
+   "lang": "zh",
+   "q": "我想裝水",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle",
+     "cup"
+    ],
+    "reply_arrive": "水在這邊，你可以裝水了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\", \"cup\"], \"reply_arrive\": \"水在這邊，你可以裝水了。\"}",
+   "s": 4.53
+  },
+  {
+   "lang": "en",
+   "q": "I want to fill up some water",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle",
+     "cup"
+    ],
+    "reply_arrive": "水在這邊，你可以裝水了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\", \"cup\"], \"reply_arrive\": \"水在這邊，你可以裝水了。\"}",
+   "s": 4.53
+  },
+  {
+   "lang": "zh",
+   "q": "好渴",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle",
+     "cup"
+    ],
+    "reply_arrive": "我帶你去取水的地方。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\", \"cup\"], \"reply_arrive\": \"我帶你去取水的地方。\"}",
+   "s": 4.36
+  },
+  {
+   "lang": "en",
+   "q": "I'm thirsty",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle",
+     "cup"
+    ],
+    "reply_arrive": "水在這邊，你可以裝水了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\", \"cup\"], \"reply_arrive\": \"水在這邊，你可以裝水了。\"}",
+   "s": 4.53
+  },
+  {
+   "lang": "zh",
+   "q": "我想坐下來",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "chair",
+     "sofa",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請坐下來。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"chair\", \"sofa\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請坐下來。\"}",
+   "s": 3.95
+  },
+  {
+   "lang": "en",
+   "q": "I want to sit down",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "chair",
+     "sofa",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請坐下來。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"chair\", \"sofa\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請坐下來。\"}",
+   "s": 3.95
+  },
+  {
+   "lang": "zh",
+   "q": "我想躺一下",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed",
+     "sofa",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請在這邊躺一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\", \"sofa\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請在這邊躺一下。\"}",
+   "s": 4.2
+  },
+  {
+   "lang": "en",
+   "q": "I want to lie down for a while",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed",
+     "sofa",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請在這邊躺一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\", \"sofa\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請在這邊躺一下。\"}",
+   "s": 4.44
+  },
+  {
+   "lang": "zh",
+   "q": "我要吃便當，找個地方放",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可放便當",
+    "candidates": [
+     "table",
+     "cabinet",
+     "bench",
+     "chair"
+    ],
+    "reply_arrive": "我帶你到可以放便當的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可放便當\", \"candidates\": [\"table\", \"cabinet\", \"bench\", \"chair\"], \"reply_arrive\": \"我帶你到可以放便當的地方了。\"}",
+   "s": 4.45
+  },
+  {
+   "lang": "en",
+   "q": "I need somewhere to put my lunch box down",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可放置物品",
+    "candidates": [
+     "table",
+     "cabinet",
+     "bench",
+     "chair"
+    ],
+    "reply_arrive": "我帶你到可以放便當的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可放置物品\", \"candidates\": [\"table\", \"cabinet\", \"bench\", \"chair\"], \"reply_arrive\": \"我帶你到可以放便當的地方了。\"}",
+   "s": 4.36
+  },
+  {
+   "lang": "zh",
+   "q": "飲料要冰一下",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可冷卻",
+    "candidates": [
+     "refrigerator"
+    ],
+    "reply_arrive": "冰箱在這裡，你可以把飲料放進去冷卻。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可冷卻\", \"candidates\": [\"refrigerator\"], \"reply_arrive\": \"冰箱在這裡，你可以把飲料放進去冷卻。\"}",
+   "s": 3.95
+  },
+  {
+   "lang": "en",
+   "q": "my drink needs to be chilled",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可冷卻飲料",
+    "candidates": [
+     "refrigerator"
+    ],
+    "reply_arrive": "飲料已經冷卻好了，請取用。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可冷卻飲料\", \"candidates\": [\"refrigerator\"], \"reply_arrive\": \"飲料已經冷卻好了，請取用。\"}",
+   "s": 3.87
+  },
+  {
+   "lang": "zh",
+   "q": "我要燒開水泡茶",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可燒水",
+    "candidates": [
+     "kettle"
+    ],
+    "reply_arrive": "電熱水壺在這邊，請稍等一會兒。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可燒水\", \"candidates\": [\"kettle\"], \"reply_arrive\": \"電熱水壺在這邊，請稍等一會兒。\"}",
+   "s": 4.03
+  },
+  {
+   "lang": "en",
+   "q": "I want to boil water for tea",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可燒水",
+    "candidates": [
+     "kettle"
+    ],
+    "reply_arrive": "電水壺在這邊，我幫你燒水。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可燒水\", \"candidates\": [\"kettle\"], \"reply_arrive\": \"電水壺在這邊，我幫你燒水。\"}",
+   "s": 3.87
+  },
+  {
+   "lang": "zh",
+   "q": "我想把包包收起來",
+   "none": false,
+   "ok": false,
+   "fails": [
+    "empty candidates"
+   ],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫你收包包。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫你收包包。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "en",
+   "q": "I want to put my bag away",
+   "none": false,
+   "ok": false,
+   "fails": [
+    "empty candidates"
+   ],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫你處理這個請求。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫你處理這個請求。\"}",
+   "s": 3.05
+  },
+  {
+   "lang": "zh",
+   "q": "我需要一個可以寫字的地方",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可寫字",
+    "candidates": [
+     "table",
+     "bench",
+     "cabinet"
+    ],
+    "reply_arrive": "我帶你到可以寫字的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可寫字\", \"candidates\": [\"table\", \"bench\", \"cabinet\"], \"reply_arrive\": \"我帶你到可以寫字的地方了。\"}",
+   "s": 4.04
+  },
+  {
+   "lang": "en",
+   "q": "I need a place to write",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可寫字",
+    "candidates": [
+     "table",
+     "bench",
+     "chair"
+    ],
+    "reply_arrive": "我帶你到可以寫字的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可寫字\", \"candidates\": [\"table\", \"bench\", \"chair\"], \"reply_arrive\": \"我帶你到可以寫字的地方了。\"}",
+   "s": 3.95
+  },
+  {
+   "lang": "zh",
+   "q": "腳好痠",
+   "none": false,
+   "ok": false,
+   "fails": [
+    "top1 bed not in ['chair', 'sofa', 'bench']"
+   ],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed"
+    ],
+    "reply_arrive": "我帶你到床邊，你可以躺下休息一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\"], \"reply_arrive\": \"我帶你到床邊，你可以躺下休息一下。\"}",
+   "s": 3.62
+  },
+  {
+   "lang": "en",
+   "q": "my legs are sore",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐或可躺",
+    "candidates": [
+     "sofa",
+     "bed",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過來了，請在這邊休息一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐或可躺\", \"candidates\": [\"sofa\", \"bed\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你過來了，請在這邊休息一下。\"}",
+   "s": 4.69
+  },
+  {
+   "lang": "zh",
+   "q": "想睡覺了",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed"
+    ],
+    "reply_arrive": "我帶你到床邊，請躺下休息吧。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\"], \"reply_arrive\": \"我帶你到床邊，請躺下休息吧。\"}",
+   "s": 3.62
+  },
+  {
+   "lang": "en",
+   "q": "I'm sleepy",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed"
+    ],
+    "reply_arrive": "我帶你到床邊，請躺下休息吧。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\"], \"reply_arrive\": \"我帶你到床邊，請躺下休息吧。\"}",
+   "s": 3.63
+  },
+  {
+   "lang": "zh",
+   "q": "我要倒杯水",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可倒水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle"
+    ],
+    "reply_arrive": "水在這邊，請倒水吧。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可倒水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\"], \"reply_arrive\": \"水在這邊，請倒水吧。\"}",
+   "s": 4.28
+  },
+  {
+   "lang": "en",
+   "q": "I want to pour a glass of water",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle"
+    ],
+    "reply_arrive": "水在這邊，請用杯子裝水。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\"], \"reply_arrive\": \"水在這邊，請用杯子裝水。\"}",
+   "s": 4.36
+  },
+  {
+   "lang": "zh",
+   "q": "不要沙發，我想坐椅子",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "chair"
+    ],
+    "reply_arrive": "椅子在這裡，請坐。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"chair\"], \"reply_arrive\": \"椅子在這裡，請坐。\"}",
+   "s": 3.14
+  },
+  {
+   "lang": "en",
+   "q": "not the sofa, I'd rather sit on a chair",
+   "none": false,
+   "ok": false,
+   "fails": [
+    "forbidden ['sofa']"
+   ],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "chair",
+     "sofa",
+     "bench",
+     "table"
+    ],
+    "reply_arrive": "椅子在這裡，請坐吧。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"chair\", \"sofa\", \"bench\", \"table\"], \"reply_arrive\": \"椅子在這裡，請坐吧。\"}",
+   "s": 4.04
+  },
+  {
+   "lang": "zh",
+   "q": "幫我找個可以坐的，最好是軟一點的",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "sofa",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你到軟一點的沙發這裡。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"sofa\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你到軟一點的沙發這裡。\"}",
+   "s": 4.04
+  },
+  {
+   "lang": "en",
+   "q": "find me somewhere to sit, preferably something soft",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐或可躺",
+    "candidates": [
+     "sofa",
+     "bed",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你到軟墊的地方了，請坐下來休息。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐或可躺\", \"candidates\": [\"sofa\", \"bed\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你到軟墊的地方了，請坐下來休息。\"}",
+   "s": 4.85
+  },
+  {
+   "lang": "zh",
+   "q": "可以帶我去坐坐嗎",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "sofa",
+     "chair",
+     "bench"
+    ],
+    "reply_arrive": "我帶你過去，可以坐下來休息一下。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"sofa\", \"chair\", \"bench\"], \"reply_arrive\": \"我帶你過去，可以坐下來休息一下。\"}",
+   "s": 4.03
+  },
+  {
+   "lang": "en",
+   "q": "can you take me somewhere to sit",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可坐",
+    "candidates": [
+     "sofa",
+     "chair",
+     "bench",
+     "bed"
+    ],
+    "reply_arrive": "我帶你到可以坐的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可坐\", \"candidates\": [\"sofa\", \"chair\", \"bench\", \"bed\"], \"reply_arrive\": \"我帶你到可以坐的地方了。\"}",
+   "s": 4.12
+  },
+  {
+   "lang": "zh",
+   "q": "帶我去可以躺下的地方",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed",
+     "sofa",
+     "bench"
+    ],
+    "reply_arrive": "我帶你到可以躺下的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\", \"sofa\", \"bench\"], \"reply_arrive\": \"我帶你到可以躺下的地方了。\"}",
+   "s": 3.95
+  },
+  {
+   "lang": "en",
+   "q": "bring me somewhere I can lie down",
+   "none": false,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": true,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可躺",
+    "candidates": [
+     "bed",
+     "sofa",
+     "bench"
+    ],
+    "reply_arrive": "我帶你到可以躺的地方了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可躺\", \"candidates\": [\"bed\", \"sofa\", \"bench\"], \"reply_arrive\": \"我帶你到可以躺的地方了。\"}",
+   "s": 3.87
+  },
+  {
+   "lang": "zh",
+   "q": "我想洗手",
+   "none": true,
+   "ok": false,
+   "fails": [
+    "should be none, got ['water_dispenser', 'kettle', 'bottle']"
+   ],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "navigate",
+    "affordance": "可取水",
+    "candidates": [
+     "water_dispenser",
+     "kettle",
+     "bottle"
+    ],
+    "reply_arrive": "水在這邊，你可以洗手了。"
+   },
+   "raw": "{\"intent\": \"navigate\", \"affordance\": \"可取水\", \"candidates\": [\"water_dispenser\", \"kettle\", \"bottle\"], \"reply_arrive\": \"水在這邊，你可以洗手了。\"}",
+   "s": 4.2
+  },
+  {
+   "lang": "en",
+   "q": "I want to wash my hands",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫你洗 hands。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫你洗 hands。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "zh",
+   "q": "今天天氣如何",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我無法提供天氣資訊。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我無法提供天氣資訊。\"}",
+   "s": 2.89
+  },
+  {
+   "lang": "en",
+   "q": "what's the weather like today",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我無法提供天氣資訊。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我無法提供天氣資訊。\"}",
+   "s": 2.89
+  },
+  {
+   "lang": "zh",
+   "q": "帶我去廁所",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法帶你去廁所。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法帶你去廁所。\"}",
+   "s": 3.14
+  },
+  {
+   "lang": "en",
+   "q": "take me to the toilet",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法帶你去衛生間。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法帶你去衛生間。\"}",
+   "s": 3.13
+  },
+  {
+   "lang": "zh",
+   "q": "開燈",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫忙開燈。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫忙開燈。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "en",
+   "q": "turn on the lights",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫忙開燈。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫忙開燈。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "zh",
+   "q": "幫我充手機",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫忙充手機。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫忙充手機。\"}",
+   "s": 2.97
+  },
+  {
+   "lang": "en",
+   "q": "charge my phone for me",
+   "none": true,
+   "ok": true,
+   "fails": [],
+   "json": true,
+   "top1": false,
+   "out": {
+    "intent": "none",
+    "affordance": "",
+    "candidates": [],
+    "reply_arrive": "抱歉，我沒辦法幫你充電。"
+   },
+   "raw": "{\"intent\": \"none\", \"affordance\": \"\", \"candidates\": [], \"reply_arrive\": \"抱歉，我沒辦法幫你充電。\"}",
+   "s": 2.97
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+# Open-vocabulary prompts for YOLOE-26. Each canonical class lists the text prompts (synonyms) that map to it.
+# Synonyms help rare classes (e.g. water dispenser). conf = per-class score threshold (tune on real data).
+default_conf: 0.30
+classes:
+  chair:
+    prompts: [chair, office chair, armchair, stool]
+    conf: 0.35
+  sofa:
+    prompts: [sofa, couch, leather sofa]
+    conf: 0.50
+  bed:
+    prompts: [bed, mattress]
+    conf: 0.50
+  table:
+    prompts: [table, desk, dining table]
+    conf: 0.35
+  bench:
+    prompts: [bench]
+    conf: 0.50
+  water_dispenser:
+    prompts: [water dispenser, water cooler, drinking fountain]
+    conf: 0.20
+  kettle:
+    prompts: [kettle, electric kettle]
+    conf: 0.25
+  bottle:
+    prompts: [bottle, water bottle]
+    conf: 0.30
+  cup:
+    prompts: [cup, mug]
+    conf: 0.30
+  refrigerator:
+    prompts: [refrigerator, fridge]
+    conf: 0.50          # raised: a white styrofoam box was confirmed as a fridge (2026-12-10)
+  # distractors: detected so that look-alikes are not forced into the classes above; never mapped
+  _person:
+    prompts: [person]
+    conf: 0.40
+  cabinet:
+    prompts: [cabinet, locker, cupboard]
+    conf: 0.40

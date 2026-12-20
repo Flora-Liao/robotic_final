@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(g13_bringup)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY launch config rviz behavior_trees DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/footprint_scan_filter.py scripts/explore_supervisor.py scripts/depth_to_scan.py scripts/semantic_detector.py scripts/semantic_map.py scripts/go_to.py scripts/intent_llm_node.py scripts/tts_node.py scripts/detection_recorder.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

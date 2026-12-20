@@ -1,0 +1,6 @@
+# Robot geometry in base_link (= centre of the 35 x 27 cm top plate). Measured 2026-11-24.
+# Body (incl. wheels) extends ~20 cm beyond the plate at front and sides; rear assumed same.
+# Used later by Nav2 costmaps (footprint) - keep in sync with launch/robot.launch.py laser_* args.
+footprint: "[[0.306, 0.29], [0.306, -0.29], [-0.306, -0.29], [-0.306, 0.29]]"   # v2: Scout Mini spec 612x580 mm (v1 plate+20cm was 0.75x0.67)
+laser: {x: 0.15, y: 0.0, z: 0.232, yaw: 0.0}   # v2: lowered to 41 cm above ground
+base_link_height_above_ground: 0.178

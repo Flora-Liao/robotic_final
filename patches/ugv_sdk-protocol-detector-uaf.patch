@@ -1,0 +1,18 @@
+diff --git a/include/ugv_sdk/utilities/protocol_detector.hpp b/include/ugv_sdk/utilities/protocol_detector.hpp
+index 7c9aeb0..bf34ae4 100644
+--- a/include/ugv_sdk/utilities/protocol_detector.hpp
++++ b/include/ugv_sdk/utilities/protocol_detector.hpp
+@@ -18,6 +18,13 @@
+ namespace westonrobot {
+ class ProtocolDetector {
+  public:
++  // Local patch (Group13): AsyncCAN's read handler keeps a shared_ptr to itself,
++  // so its IO thread outlives this detector and keeps writing into our (freed)
++  // atomics -> "stack smashing detected" in scout_base. Stop it explicitly.
++  ~ProtocolDetector() {
++    if (can_) can_->Close();
++  }
++
+   bool Connect(std::string can_name);
+ 
+   ProtocolVersion DetectProtocolVersion(uint32_t timeout_sec);

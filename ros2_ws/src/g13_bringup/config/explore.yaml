@@ -1,0 +1,15 @@
+# explore_lite (m-explore-ros2) - frontier exploration on slam_toolbox /map, goals sent to Nav2.
+explore_node:
+  ros__parameters:
+    robot_base_frame: laser          # laser (x=+0.205) is always inside the SLAM map; base_link can sit just outside it (rear is blind)
+    costmap_topic: map               # slam_toolbox full map (published every map_update_interval)
+    costmap_updates_topic: map_updates   # slam_toolbox doesn't publish this; harmless
+    visualize: true                  # /explore/frontiers markers (show in Foxglove/RViz)
+    planner_frequency: 0.3           # re-pick frontier every ~3 s
+    progress_timeout: 30.0           # blacklist a frontier if no progress for 30 s
+    potential_scale: 3.0             # prefer near frontiers
+    orientation_scale: 0.0
+    gain_scale: 1.0                  # prefer big frontiers
+    transform_tolerance: 0.3
+    min_frontier_size: 0.4           # m; URG-04LX + small rooms -> smaller than default 0.75
+    return_to_init: false            # explore_supervisor.py handles return-home + map saving

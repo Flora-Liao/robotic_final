@@ -1,0 +1,38 @@
+# environments / build output
+venv_det/
+tools/.venv/
+__pycache__/
+*.pyc
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+# third-party ROS packages: see ros2_ws/thirdparty.repos + patches/
+ros2_ws/src/ugv_sdk/
+ros2_ws/src/scout_ros2/
+ros2_ws/src/urg_node2/
+ros2_ws/src/OrbbecSDK_ROS2/
+ros2_ws/src/m-explore-ros2/
+# large / generated data
+models/
+videos/
+bags/
+recordings/
+tts/
+*.log
+*.mp4
+*.mcap
+*.db
+# maps: keep only the demo maps
+maps/*
+!maps/auto_20261210_181559.*
+!maps/auto_20261201_203533.*
+!maps/auto_20261210_181559_map.png
+# debug screenshots
+/*.png
+/*.jpg
+# backups
+*.bak_v*
+*.part
+*.ts
+*.pt
+*.onnx

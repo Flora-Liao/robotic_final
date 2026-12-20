@@ -1,0 +1,36 @@
+diff --git a/scout_base/src/scout_base_node.cpp b/scout_base/src/scout_base_node.cpp
+index 86d05a7..c467c99 100644
+--- a/scout_base/src/scout_base_node.cpp
++++ b/scout_base/src/scout_base_node.cpp
+@@ -37,5 +37,8 @@ int main(int argc, char **argv) {
+     robot->Run();
+   }
+ 
++  // Group13 patch: tear down before static destructors run (avoids glibc mutex abort on Ctrl+C)
++  robot.reset();
++  if (rclcpp::ok()) rclcpp::shutdown();
+   return 0;
+ }
+\ No newline at end of file
+diff --git a/scout_base/src/scout_base_ros.cpp b/scout_base/src/scout_base_ros.cpp
+index 4111966..27eadf3 100644
+--- a/scout_base/src/scout_base_ros.cpp
++++ b/scout_base/src/scout_base_ros.cpp
+@@ -163,7 +163,7 @@ void ScoutBaseRos::Run() {
+     AgxControlMode robot_control;
+     keep_running_ = true;
+     rclcpp::Rate rate(50);
+-    while (keep_running_) {
++    while (keep_running_ && rclcpp::ok()) {  // Group13 patch: avoid spin after shutdown
+       messenger->PublishStateToROS();
+       robot_control = robot_->GetRobotState().system_state.control_mode;
+       if (auto_reconnect_ && robot_control == CONTROL_MODE_STANDBY) {
+@@ -203,7 +203,7 @@ void ScoutBaseRos::Run() {
+     messenger->SetupSubscription();
+     rclcpp::Rate rate(50);
+     keep_running_ = true;
+-    while (keep_running_) {
++    while (keep_running_ && rclcpp::ok()) {  // Group13 patch: avoid spin after shutdown
+       messenger->PublishStateToROS();
+       rclcpp::spin_some(shared_from_this());
+       rate.sleep();
